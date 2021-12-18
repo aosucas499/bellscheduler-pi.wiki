@@ -1,0 +1,1 @@
+Para que el programa acceda a tus archivos de audio, coloca dichos archivos en la carpeta `music` que se encuentra dentro de la carpeta `BELLSCHEDULER`, localizada en la carpeta de usuario del sistema.
