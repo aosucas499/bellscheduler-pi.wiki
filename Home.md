@@ -4,3 +4,5 @@
 
 [Exportar alarmas de la app original de Lliurex](https://github.com/aosucas499/bellscheduler-pi/wiki/Exportar-alarmas-de-la-app-original-de-lliurex)
 
+[Sonidos y copia de seguridad de Android a la Raspberry](https://github.com/aosucas499/bellscheduler-pi/wiki/Sonidos-y-copia-de-seguridad-de-Android-a-la-Raspberry)
+
