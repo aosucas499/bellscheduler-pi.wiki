@@ -25,7 +25,7 @@ Como observarás en el cuadro de diálogo tenemos que introducir alguna informac
 
 ![](https://user-images.githubusercontent.com/72696244/117055521-86124a80-ad1b-11eb-8f56-b1168f4d6109.jpg)
 
-3. Pulsamos para cambiar a la ventana de la izquierda y pulsamos en "almacenamiento interno compartido", que es la memoria del teléfono móvil y buscamos las  sonidos o copias de seguridad que queremos copiar en la raspberry. Recuerda que no debemos copiar carpetas, solo archivos.
+3. Pulsamos para cambiar a la ventana de la izquierda y pulsamos en "almacenamiento interno compartido", que es la memoria del teléfono móvil y buscamos los  sonidos o copias de seguridad que queremos copiar en la raspberry. Recuerda que no debemos copiar carpetas, solo archivos.
 
 ![](https://user-images.githubusercontent.com/72696244/117055527-87dc0e00-ad1b-11eb-837f-1b9912b7a85c.jpg)
 
@@ -33,9 +33,11 @@ A continuación seleccionamos los sonidos o copias de seguridad .zip uno a uno p
 
 ![](https://user-images.githubusercontent.com/72696244/117055524-87437780-ad1b-11eb-8cfa-11231c9cef27.jpg)
 
-4. Volvemos a la ventana de la derecha, donde estaba nuestra raspberry y pulsamos sobre ella. Seguramente se nos abrirán un par de carpetas, pulsamos en "BELLSCHEDULER".
+4. Volvemos a la ventana de la derecha, donde estaba nuestra raspberry y pulsamos sobre ella. Seguramente se nos abrirán un par de carpetas, pulsamos en "BELLSCHEDULER", y dentro de esta, music.
 
-5. Volvemos a la ventana de la izquierda, donde estaba nuestro teléfono con los sonidos o copias de seguridad seleccionados  y pulsamos en el icono "copiar" de la derecha que se habrá activado y comenzará la copia  la carpeta "BELLSCHEDULER" de nuestra raspberry.
+5. Volvemos a la ventana de la izquierda, donde estaba nuestro teléfono con los sonidos o copias de seguridad seleccionados  y pulsamos en el icono "copiar" de la derecha que se habrá activado y comenzará la copia  la carpeta "BELLSCHEDULER/music" de nuestra raspberry.
+
+6. Los sonidos copiados o copias de seguridad aparecerán en la aplicación BELLSCHEDULER al abrirla.
 
 
 
